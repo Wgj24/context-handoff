@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Local Claude Code settings
+.claude/
+
+# Per-workspace runtime state created by context-handoff
+.opencode/handoff.md
+.opencode/handoff-link.json
+.opencode/handoff.lock
+.opencode/handoff-link.json.*.tmp
+
+# Local environment files
+.env
+.env.*
+!.env.example
